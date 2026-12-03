@@ -71,9 +71,3 @@ This interactive dashboard allows you to play around the data & find key busines
 ## Limitations & Future Work
 - Dataset covers a single snapshot; **no time-series or profit/cost data**, so margin impact of discounts can't be measured.
 - Median imputation for ratings is a simplification; alternatives could be tested.
-- Possible extensions: **RFM segmentation, K-Means clustering, churn/subscription prediction, A/B test design for recommendations**.
-   ```
-2. Run the notebook to clean the data and load it into PostgreSQL (update your connection details).
-3. Execute the SQL scripts in `/sql` to reproduce the analysis.
-4. Open the `.pbix` file in Power BI Desktop to explore the dashboard.
-
