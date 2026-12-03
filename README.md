@@ -35,6 +35,20 @@ Visualization: Power BI
 
 Raw CSV → Python (clean + engineer features) → PostgreSQL → SQL analysis → Power BI dashboard → Insights & recommendations
 
+
+## Power BI Dashboard:
+
+Below are a few snippets from the project.
+<img width="1315" height="727" alt="image" src="https://github.com/user-attachments/assets/f2fe58d0-3994-44a3-a10b-fe546b7f3058" />
+
+You can see the disparity between Male & female customers
+<img width="1316" height="728" alt="image" src="https://github.com/user-attachments/assets/5634e9e8-024e-4235-9b7d-e6bef7a79916" />
+<img width="1316" height="708" alt="image" src="https://github.com/user-attachments/assets/1a149a55-d09f-4c4a-a677-9f27e4c86953" />
+
+This interactive dashboard allows you to play around the data & find key business insights like, "How many Male customers who bought clothes happened to make payment via bank transfer"?
+<img width="1316" height="708" alt="image" src="https://github.com/user-attachments/assets/697f17b4-2f22-4fd5-b7f8-49a00515d4df" />
+
+
 ## Key Insights
 - **Revenue is male-skewed:** Male customers generate **~67.7%** of revenue ($157,890) versus ~32.3% for female ($75,191).
 - **Clothing dominates:** Clothing leads category revenue at **$104,264**, followed by Accessories ($74,200), Footwear ($36,093), and Outerwear ($18,524).
@@ -63,5 +77,3 @@ Raw CSV → Python (clean + engineer features) → PostgreSQL → SQL analysis �
 3. Execute the SQL scripts in `/sql` to reproduce the analysis.
 4. Open the `.pbix` file in Power BI Desktop to explore the dashboard.
 
-## 🙌 Acknowledgements
-Project guided by the [WeXllent YouTube channel](https://youtube.com/@c_wexllent).
